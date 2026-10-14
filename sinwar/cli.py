@@ -56,10 +56,6 @@ def start():
                 else:
                     print("\n[!] Invalid option.")
 
-
-
-
-
         elif choice == "2":
             while True:
                 network_choice = show_network_menu()
